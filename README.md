@@ -1,16 +1,26 @@
-## Hi there 👋
+# Calculadora de Terminal em C
+Este projeto tem como propósito gerar uma calculadora simples que funciona totalmente através do terminal a partit de comandos simples. Entre as operações disponíveis, estão a Adição, a Subtração, a Multiplicação, a Divisão e a função de Saída.
 
-<!--
-**juliocesar-tech/juliocesar-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Funcionalidades
+Principais Recursos:
 
-Here are some ideas to get you started:
+### Menu Inicial:
+Ao executar o arquivo *calculadora.c*, o terminal gera automaticamente o Menu Inicial, contendo as opções de funcionamento do projeto e a entrada.
+<!--Adicionar foto do menu inicial-->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Adição:
+Escolhendo a entrada "1", a função pede dois números racionais, e retorna a soma entre os dois.
+<!--Adicionar foto da função adição-->
+
+### Subtração:
+Na opção "2", se pede dois racionais, retornando a diferença do primeiro pelo segundo deles.
+<!--Adicionar foto da função subtração-->
+
+### Multiplicação:
+Na terceira alternativa, colocamos dois números e nos é mostrado a multiplicação entre os dois.
+
+### Divisão:
+Na quarta opção, ocorre a divisão do primeiro pelo segundo dos dois números de entrada. Retorna um erro caso o divisor ser 0.
+
+### Saída e outras características:
+-Após qualquer uma das operações(1 a 4), o usuário pode escolher continuar ou não a usar a calculadora.
